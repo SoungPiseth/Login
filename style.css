@@ -1,0 +1,151 @@
+@font-face {
+    font-family: "poppins";
+    src: url("fonts/Poppins-SemiBold.ttf") format("truetype");
+}
+
+body {
+    height: 90vh;
+    display: flex;
+    margin: 0;
+    padding: 0;
+    font-family: "poppins";
+    background-image: url("images/code\ GIF.gif");
+    background-size: cover;
+    justify-content: center;
+    align-items: center;
+}
+
+.logo {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    width: 350px;
+    height: auto;
+}
+
+.container {
+
+margin-top: 100px;
+    max-width: 320px;
+    width: 100%;
+    padding: 50px;
+    box-shadow: 0 0 5px rgba(20, 135, 243, 0.596);
+    background: transparent;
+    border-radius: 30px;
+    text-align: center;
+    opacity: 0;
+    backdrop-filter: blur(12px);
+}
+.container.show{
+    opacity: 1;
+    transition:top 0ms ease-in-out 0ms,
+                   transform 300ms ease-in-out 0ms,
+                   opacity 300ms ease-in-out 0ms;
+}
+
+h2 {
+    font-family: "poppins";
+    text-align: center;
+    color: #ffffff;
+}
+
+input {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    border: 1px solid #ddd;
+    border-radius: 15px;
+    box-sizing: border-box;
+}
+
+.inputbox{
+    position: relative;
+}
+.inputbox input{
+    padding:10px;
+    border:1px solid rgb(255, 255, 255);
+    background:transparent;
+    outline:none;
+    color:#fff;
+    font-size:1em;
+    border-radius: 15px;
+    transition:0.25s;
+}
+.inputbox i{
+    position: absolute;
+    right: 20px;
+    top: 73px;
+    left: 90%;
+    transform: translateY(-50px);
+    color: #757575;
+    cursor: pointer;
+}
+.inputbox span{
+    position: absolute;
+    left:0;
+    top:10px;
+    padding:12px;
+    pointer-events: none;
+    font-size:0.70em;
+    color:rgba(255,255,255,0.25);
+    text-transform: uppercase;
+    transition:0.25s;
+}
+.inputbox input:valid ~ span,
+.inputbox input:focus ~span{
+    color:#007bff;
+    transform:translateY(-15px);
+    font-size:0.65em;
+    padding:0 10px;
+    letter-spacing: 0.2em;
+}
+.inputbox input:valid,
+.inputbox input:focus{
+    border:1px solid #007bff;
+}
+
+button {
+    font-family: "poppins";
+    font-size: 15px;
+    width: 100%;
+    padding: 10px;
+    background: #007bff;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    margin-top: 20px;
+    margin-right: 20px;
+    
+}
+
+button:hover {
+    background: #0056b3;
+}
+
+button[id="btn-Log-in"]{
+    position: absolute;
+    width: 120px;
+    height: 50px;
+    border-radius: 20px;
+    border: none;
+    cursor: pointer;
+    margin-bottom: 500px;
+    box-shadow: rgb(138, 167, 138) 0px 01px 04px ;
+    font-size: 20px;
+    align-content: center;
+    right: 18px;
+    top: 10px;
+}
+p {
+    color: #ffffff;
+    text-align: center;
+    font-size: 0.9rem;
+}
+p a {
+    color: #007bff;
+    text-decoration: none;
+}
+p a:hover {
+    text-decoration: underline;
+}

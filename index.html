@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login & Register System</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+</head>
+
+<body>
+    <button id="btn-Log-in" onclick="changeLogin()">Log in </button>
+    <img src="images/logo.png" alt="setech logo" class="logo">
+    <div class="container" id="Overlay">
+    
+        <!-- Login Form -->
+        <div id="login-form">
+            <h2>Log in</h2> 
+            <div class="inputbox">
+                <input type="email" id="login-user" required>
+                <i id="toggle" class="fa-regular fa-envelope"></i>
+                <span>Enter Your Email </span>
+                
+            </div>
+            <div class="inputbox">
+                <input type="password" id="login-pass" required>
+                <i id="toggleeyes" onclick="ChangeIcon()"  class="fa-solid fa-eye-slash"></i>
+                <span>Enter Your Password</span>
+            </div>
+            <button onclick="login()">Log in</button>
+            <p>Don't have an account? <a href="#" onclick="toggleForm()">Sign up</a></p>
+        </div>
+        <!-- Register Form -->
+        <div id="register-form" style="display: none;">
+            <h2>Sign up</h2>
+            <div class="inputbox">
+                <input type="email" id="reg-user" required>
+                <i id="toggle" class="fa-regular fa-envelope"></i>
+                <span>Enter Your Email</span>
+            </div>
+            <div class="inputbox">
+                <input type="passwords" id="reg-pass" required>
+                <i id="toggleeye" onclick="ChangeIcon()"  class="fa-solid fa-eye-slash"></i>
+                <span>Create a Password</span>
+            </div>
+            <div class="inputbox">
+                <input type="passwordes" id="reg-confirm-pass" required>
+                <i id="toggleconfirm" onclick="ChangeIcon()"  class="fa-solid fa-eye-slash"></i>
+                <span>Confirm Your Password</span>
+            </div>
+            <button onclick="register()">Sign up</button>
+            <p>Already have an account? <a href="#" onclick="toggleForm()">Log in</a></p>
+        </div>
+    </div>
+
+
+    <script src="script.js"></script>
+</body>
+
+</html>
